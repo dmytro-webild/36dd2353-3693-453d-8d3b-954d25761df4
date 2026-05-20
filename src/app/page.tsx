@@ -95,7 +95,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       products={[
         {
-          id: "1",          name: "Noir Feature Film",          price: "Featured",          imageSrc: "http://img.b2bpic.net/free-photo/city-lights-foggy-night_250224-352.jpg"},
+          id: "1",          name: "Tadap : The Last Night Trails",          price: "official music video",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3DzdBUpstlFZ8fvQYyEbMhYc5m3/uploaded-1779300074633-o72r4zd4.png"},
         {
           id: "2",          name: "Luxury Brand Spot",          price: "Commercial",          imageSrc: "http://img.b2bpic.net/free-photo/trends-fashion-moderm-latest-design-style_53876-21301.jpg"},
         {
